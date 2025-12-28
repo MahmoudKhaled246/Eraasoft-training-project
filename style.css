@@ -8,6 +8,65 @@
   font-family: "Open Sans", sans-serif;
 }
 
+a {
+  transition: all ease 0.5s;
+}
+
+.facebook:hover {
+  color: #1877f2 !important;
+}
+
+.twitter:hover {
+  color: #26a7de !important;
+}
+
+.instagram i {
+  transition: all 0.3s ease !important;
+}
+
+.instagram:hover i {
+  background: linear-gradient(
+    45deg,
+    #405de6,
+    #5851db,
+    #833ab4,
+    #c13584,
+    #e1306c,
+    #fd1d1d
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.youtube:hover {
+  color: #ff0000 !important;
+}
+
+button {
+  background-color: #34365a;
+  color: white;
+  border-radius: 3rem;
+  padding: 1rem;
+  text-transform: uppercase;
+  width: 200px;
+  font-size: 1rem;
+  font-weight: 700;
+  border: #34365a 2px solid;
+  transition: all ease 0.5s;
+
+  &:hover {
+    cursor: pointer;
+    background-color: white !important;
+    color: #34365a;
+    border: white 2px solid;
+  }
+}
+/* 
+button:hover {
+  cursor: pointer;
+} */
+
 header {
   width: 100%;
   display: flex;
@@ -25,21 +84,6 @@ header {
       font-weight: 700;
     }
   }
-}
-
-button {
-  background-color: #34365a;
-  color: white;
-  border-radius: 3rem;
-  padding: 1rem;
-  text-transform: uppercase;
-  width: 200px;
-  font-size: 1rem;
-  font-weight: 700;
-}
-
-button:hover {
-  cursor: pointer;
 }
 
 span {
@@ -95,18 +139,6 @@ span {
         a {
           color: black;
         }
-      }
-
-      button {
-        background-color: #34365a;
-        color: white;
-        border-radius: 3rem;
-        padding: 1rem;
-        text-transform: uppercase;
-        border: 0px;
-        width: 200px;
-        font-size: 1rem;
-        font-weight: 700;
       }
     }
   }
@@ -170,12 +202,7 @@ span {
             color: black;
           }
 
-          button {
-            background-color: transparent;
-            border-radius: 3rem;
-            padding: 1rem;
-            text-transform: uppercase;
-            border: 2px solid;
+          /* button {
             width: 200px;
             font-size: 1rem;
             font-weight: 700;
@@ -186,14 +213,18 @@ span {
             color: #34365a;
             border: 2px solid white;
             cursor: pointer;
-          }
+          } */
         }
 
         .yellow {
           background-color: #f1bb13;
           button {
             color: #34365a;
-            border-color: #34365a;
+            background-color: #f1bb13;
+
+            &:hover {
+              border-color: #f1bb13;
+            }
           }
         }
 
@@ -203,6 +234,11 @@ span {
           button {
             color: white;
             border-color: white;
+            background-color: #34365a;
+
+            &:hover {
+              color: #34365a;
+            }
           }
         }
 
@@ -287,6 +323,12 @@ span {
         .right {
           background-color: white;
           color: #34365a;
+
+          &:hover {
+            background-color: #34365a !important;
+            color: white;
+            border-color: white;
+          }
         }
       }
     }
@@ -426,7 +468,9 @@ span {
         height: 53%;
 
         button {
-          border: #34365a;
+          &:hover {
+            border-color: #34365a;
+          }
         }
       }
     }
@@ -836,6 +880,11 @@ span {
             padding: 5px;
             border-radius: 50%;
             height: 100%;
+            transition: all ease 0.5s;
+          }
+
+          #vk:hover {
+            color: #4c75a3;
           }
         }
       }
@@ -875,6 +924,14 @@ span {
             color: black;
             font-size: 1.1rem;
             font-weight: bold;
+            transition: all ease 0.5s;
+
+            &:hover {
+              background-color: #34365a;
+              border-color: white;
+              color: white;
+              cursor: pointer;
+            }
           }
         }
       }
